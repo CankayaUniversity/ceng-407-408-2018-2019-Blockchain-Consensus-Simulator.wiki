@@ -1,4 +1,4 @@
-*****
+
 # ****BLOCKCHAIN CONSENSUS SIMULATOR****
 * ****Canay TAŞAR (c1511057@student.cankaya.edu.tr)****
 
