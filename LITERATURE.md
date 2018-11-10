@@ -1,4 +1,5 @@
-# BLOCKCHAIN CONSENSUS SIMULATOR
+*****
+# ****BLOCKCHAIN CONSENSUS SIMULATOR****
 * ****Canay TAŞAR (c1511057@student.cankaya.edu.tr)****
 
 * ****Hanife Hazel GÜLLER (c1611669@student.cankaya.edu.tr)****
@@ -184,4 +185,4 @@ In this CENG 407 project, we talk about the blockchain consensus simulator. Base
 [3] N. Acheson, “What is bitcoin?,” CoinDesk, 29-Jan-2018. [Online]. Available: https://www.coindesk.com/information/what-is-bitcoin/. [Accessed: 30-Oct-2018].
 
 
-****
+*****
