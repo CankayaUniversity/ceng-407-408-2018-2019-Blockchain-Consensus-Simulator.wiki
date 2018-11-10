@@ -9,6 +9,7 @@
 ***
 # ****Abstract****
 Blockchain is a concept that has gained popularity thanks to bitcoin.The most important reason for this system to stand out is that it is fast and reliable.Briefly ,blockchain explains the structure of the data blocks with each other hash function combined with the structure.This blockchain is kept in an independent database, which makes the system faster and more secure.It has a network that computers have access to and use of the database.The name of this network is P2P (Peer-to-peer) network.There is no server.Also consensus algorithms are used to ensure the security of networks.
+
 In introduction part ; What is the blockchain? How is the data kept? Why use the consensus algorithm? How do I create network structures? And how can we simulate this system?
 detailed information about the questions given.
 In the last part of this study, simulation systems and simulation systems are given information about the application.
