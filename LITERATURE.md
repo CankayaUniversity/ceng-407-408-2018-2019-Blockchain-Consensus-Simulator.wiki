@@ -1,11 +1,10 @@
-***
+
 
 # BLOCKCHAIN CONSENSUS SIMULATOR
 ### Canay TAŞAR (c1511057@student.cankaya.edu.tr)
 ### Hanife Hazel GÜLLER (c1611669@student.cankaya.edu.tr)
 ### M.Mustafa ERCAN (c1511020@student.cankaya.edu.tr)
 ### Yağmur Ebrar ÖZYURT (c1611864@student.cankaya.edu.tr)
-
 ***
 # ****Abstract****
 Blockchain is a concept that has gained popularity thanks to bitcoin.The most important reason for this system to stand out is that it is fast and reliable.Briefly ,blockchain explains the structure of the data blocks with each other hash function combined with the structure.This blockchain is kept in an independent database, which makes the system faster and more secure.It has a network that computers have access to and use of the database.The name of this network is P2P (Peer-to-peer) network.There is no server.Also consensus algorithms are used to ensure the security of networks.
