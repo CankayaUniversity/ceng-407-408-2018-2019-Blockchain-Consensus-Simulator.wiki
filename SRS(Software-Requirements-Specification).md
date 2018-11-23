@@ -106,9 +106,9 @@ There are no external communications interface requirements.
 * Cryptology   
  
  ****Diagram:****
-(https://drive.google.com/open?id=1MZVsA7OnReRq24mOkWoaU6-yxLggjZZS)
 
-        Figure A Main Page Use Case Diagram
+![Figure A Main Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
+        
 
 ****Brief Description:****
 
@@ -126,8 +126,9 @@ The administrator is signing in when logging in. The administrator is signing in
 * Sign out
 
 ****Diagram:****
-(https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
-****![Figure B User Login System Page Use Case Diagram]****
+
+****![Figure B User Login System Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
+****
 
 
 ****Brief Description:****
