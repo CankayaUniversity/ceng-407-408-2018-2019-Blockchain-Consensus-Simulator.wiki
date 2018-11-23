@@ -45,7 +45,7 @@
 ### Figure B Login System Page Use Case
 
 
-#1. INTRODUCTION 
+# 1. INTRODUCTION 
 
 ## 1.1 Purpose 
 The purpose of this document is to test the behavior of a blockchain consensus simulator consensus algorithm and observe the main blockchain and fork, we have developed a decentralized blockchain network, which makes it possible to generate and simulate the transmission of transaction orders.
