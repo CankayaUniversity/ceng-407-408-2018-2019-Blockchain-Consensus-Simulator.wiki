@@ -70,17 +70,17 @@ The Scrum method offers us a simple but flexible management phase, rather than s
 Scrum is also divided into sprints to complete the time required for the main work to be done.There are tasks for team members in the split.At the end of each splint, the necessary tests are carried out. This allows us to reduce the errors that may occur during the development of the software.For these reasons we decided to develop our project with Scrum which is an agile software development methodology..
 We have created a Scrum Board to complete the tasks defined in the project.So that we have made the distribution of tasks and the need to complete the time we have divided the splints.After each period is completed, necessary tests are performed.
 ### 2.2 User Characteristic
-### 2.2.1.User
+### 2.2.1.****User****
+### 2.2.1.1.
+User must read and understand Turkish language due to simulation system  language is Turkish.
+### 2.2.1.2.
+User must know how to use a computer.
 
-2.2.1.1.User must read and understand Turkish language due to simulation system  language is Turkish.
-
-2.2.1.2. User must know how to use a computer.
-
-### 2.2.2. Administrator
-
-2.2.2.1. Administrator must read and understand Turkish language due to simulation system  language is Turkish.
-
-2.2.2.2. Administrator must be know simulation system structure and working principle.
+### 2.2.2.****Administrator****
+### 2.2.2.1. 
+Administrator must read and understand Turkish language due to simulation system  language is Turkish.
+### 2.2.2.2. 
+Administrator must be know simulation system structure and working principle.
 
 ## 3. Requirements Specification
 ### 3.1 External Interface Requirements
