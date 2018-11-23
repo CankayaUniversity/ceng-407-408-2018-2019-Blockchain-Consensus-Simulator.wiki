@@ -109,8 +109,7 @@ There are no external communications interface requirements.
  ****Diagram:****
 [Figure A](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
 
-![Figure A Main Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
-    
+![Figure A Main Page Use Case Diagram](ceng-407-408-Blockchain-Consensus-Simulator/administratorusecasediagram.PNG)
 
 ****Brief Description:****
 
@@ -128,9 +127,9 @@ The administrator is signing in when logging in. The administrator is signing in
 * Sign out
 
 ****Diagram:****
+[Figure B](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
 
-****![Figure B User Login System Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
-****
+![Figure B Main Login System Page Use Case Diagram](ceng-407-408-Blockchain-Consensus-Simulator/userusecasediagram.PNG)
 
 
 ****Brief Description:****
