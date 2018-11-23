@@ -8,5 +8,5 @@
 ## This wiki page includes:
 * [Work Plan](https://docs.google.com/spreadsheets/d/1FkUQ1RPqmqrUbsZPaCLm3Ot8l1H-s8nAWvKlf-veXvQ/edit?usp=sharing) 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/wiki/LITERATURE)
-*
-*Software Design Document
+* SRS(Software Requirements Specification)
+* SDD(Software Design Document)
