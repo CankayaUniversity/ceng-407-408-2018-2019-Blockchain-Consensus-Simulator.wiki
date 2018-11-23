@@ -108,7 +108,7 @@ There are no external communications interface requirements.
  ****Diagram:****
 
 ![Figure A Main Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
-        
+    
 
 ****Brief Description:****
 
