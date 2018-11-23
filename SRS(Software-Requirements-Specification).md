@@ -41,8 +41,9 @@
 ### 3.5 Safety Requirement
 ### 4.References
 ### List of Figures
-### Figure A Main Page Use Case
-### Figure B Login System Page Use Case
+****Figure A Main Page Use Case****
+
+****Figure B Login System Page Use Case****
 
 
 # 1. INTRODUCTION 
@@ -106,6 +107,7 @@ There are no external communications interface requirements.
 * Cryptology   
  
  ****Diagram:****
+[Figure A](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
 
 ![Figure A Main Page Use Case Diagram](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
     
