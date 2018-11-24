@@ -85,8 +85,8 @@ This project will benefit from the communication between block chains, it gives 
 
 ## 1.4 Overview of Document
 The second part of the document shows the functions of our system and the usage status of each function.Requirement Specification chapter is written for software developers and explained details of the functionality of the blockchain simulation system.
-## 2. Over All Description
-### 2.1 Product Perspective
+# 2. Over All Description
+## 2.1 Product Perspective
 The purpose of the blockchain consensus simulation is to simulate the operations on the block chain structure.
 User is not authorized to change the system after logging in.The administrator is also responsible for the transfer manipulations in the system.
 This project is a desktop application developed using java language.
@@ -95,7 +95,7 @@ For developing the project, we have planned to use Scrum which is an agile softw
 The Scrum method offers us a simple but flexible management phase, rather than specifying the steps that need to be followed in detail in the project when developing a project.[1]Particularly, it is possible to change this process while splinters are moving.
 Scrum is also divided into sprints to complete the time required for the main work to be done.There are tasks for team members in the split.At the end of each splint, the necessary tests are carried out. This allows us to reduce the errors that may occur during the development of the software.For these reasons we decided to develop our project with Scrum which is an agile software development methodology..
 We have created a Scrum Board to complete the tasks defined in the project.So that we have made the distribution of tasks and the need to complete the time we have divided the splints.After each period is completed, necessary tests are performed.
-### 2.2 User Characteristic
+## 2.2 User Characteristic
 ### 2.2.1.****User****
 ### 2.2.1.1.
 User must read and understand Turkish language due to simulation system  language is Turkish.
@@ -108,8 +108,8 @@ Administrator must read and understand Turkish language due to simulation system
 ### 2.2.2.2. 
 Administrator must be know simulation system structure and working principle.
 
-## 3. Requirements Specification
-### 3.1 External Interface Requirements
+# 3. Requirements Specification
+## 3.1 External Interface Requirements
 ### 3.1.1. User interfaces
 The user interface will be worked on Windows.
 ### 3.1.2. Hardware interfaces
@@ -118,7 +118,7 @@ The blockchain consensus simulation work with java language. So requires necessa
 There are no external software interface requirements.
 ### 3.1.4. Communications interfaces
 There are no external communications interface requirements.
-### 3.2 Functional Requirements
+## 3.2 Functional Requirements
 ### 3.2.1. Administrator Signing Control Page
 ****Use Case:****
 * Administrator
@@ -195,6 +195,7 @@ This system is no adaptability requirement.
 This system is no scalability requirement.
 ### 3.5 Safety Requirement
 This system is no safety requirement.
-## 4.References
+# 4.References
+
 [1]ACMSoftware.(2018).ScrumNedir?.[online]Availableat: http://www.acm-software.com/scrum/ [Accessed 23 Nov. 2018].
 
