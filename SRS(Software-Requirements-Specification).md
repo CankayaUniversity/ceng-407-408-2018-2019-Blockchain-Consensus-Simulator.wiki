@@ -55,7 +55,7 @@ This system can also be used to monitor the effects of blockchain based system a
 ## 1.2 Scope of Project
 Nowadays, the software used for blockchain based systems is insufficient in many ways.For this reason, having an easy user interface has created the need for an application to modify the basic parameters to create a network and to observe the behavior of the consensus algorithm.
  
-This project will benefit from the communication between block chains, it gives permit a reliable entry into the framework through a system. Then the user can access the process and enter the data to perform operations. during these operations, 
+This project will benefit from the communication between block chains, it gives permit a reliable entry into the framework through a system. Then the user can access the process and enter the data to perform operations.  
 
 ## 1.3 Glossary
 ## 1.4 Overview of Document
