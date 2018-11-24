@@ -87,7 +87,7 @@ Administrator must be know simulation system structure and working principle.
 ### 3.1 External Interface Requirements
 ### 3.1.1. User interfaces
 The user interface will be worked on Windows.
-3.1.2. Hardware interfaces
+### 3.1.2. Hardware interfaces
 The blockchain consensus simulation work with java language. So requires necessary drivers installed within the operating system in PC. 
 ### 3.1.3. Software interfaces
 There are no external software interface requirements.
