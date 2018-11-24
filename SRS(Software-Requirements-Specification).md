@@ -107,10 +107,11 @@ There are no external communications interface requirements.
 * Cryptology   
  
  ****Diagram:****
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/administrator%20use%20case%20diagram.PNG" width="600" height="350">
 
-![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/administrator%20use%20case%20diagram.PNG)
 
 ****Figure A Main Page Use Case Diagram****
+
 ****Brief Description:****
 
 The Main Page Diagram (Figure A) The use case diagram showing the background operations. 
@@ -127,8 +128,7 @@ The administrator is signing in when logging in. The administrator is signing in
 * Sign out
 
 ****Diagram:****
-
-![Figure B](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG)
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG" width="600" height="350">
 
 
 ***Figure B Main Login System Page Use Case Diagram****
