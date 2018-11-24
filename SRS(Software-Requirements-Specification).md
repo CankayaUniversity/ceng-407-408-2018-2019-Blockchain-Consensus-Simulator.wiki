@@ -107,10 +107,10 @@ There are no external communications interface requirements.
 * Cryptology   
  
  ****Diagram:****
-[Figure A](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
 
-![Figure A Main Page Use Case Diagram](ceng-407-408-Blockchain-Consensus-Simulator/administratorusecasediagram.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/administrator%20use%20case%20diagram.PNG)
 
+****Figure A Main Page Use Case Diagram****
 ****Brief Description:****
 
 The Main Page Diagram (Figure A) The use case diagram showing the background operations. 
@@ -127,11 +127,11 @@ The administrator is signing in when logging in. The administrator is signing in
 * Sign out
 
 ****Diagram:****
-[Figure B](https://drive.google.com/open?id=1SJdWnvOT5vVCLYNIV3ACeFEOJFhgX9td)
 
-![Figure B Main Login System Page Use Case Diagram](ceng-407-408-Blockchain-Consensus-Simulator/userusecasediagram.PNG)
+![Figure B](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG)
 
 
+***Figure B Main Login System Page Use Case Diagram****
 ****Brief Description:****
 
 The User Login System Page Diagram (Figure B) User Login System Page of the application. User can access transaction when logged in. Then enters the data. If the user has entered an unsuitable pin, the sign out is output .
