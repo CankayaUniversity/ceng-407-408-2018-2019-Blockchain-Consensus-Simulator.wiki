@@ -134,6 +134,7 @@ The administrator is signing in when logging in. The administrator is signing in
 
 
 ***Figure B Main Login System Page Use Case Diagram****
+
 ****Brief Description:****
 
 The User Login System Page Diagram (Figure B) User Login System Page of the application. User can access transaction when logged in. Then enters the data. If the user has entered an unsuitable pin, the sign out is output .
