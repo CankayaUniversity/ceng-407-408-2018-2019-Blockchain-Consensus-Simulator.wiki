@@ -58,6 +58,7 @@ Nowadays, the software used for blockchain based systems is insufficient in many
 This project will benefit from the communication between block chains, it gives permit a reliable entry into the framework through a system. Then the user can access the process and enter the data to perform operations. during these operations, The PoW and PoS algorithms in the background control the security status, the network, and the transfer is completed safely. 
 
 ## 1.3 Glossary
+### Term / Definition 
  
 ****Bitcoin:**** The first and most popular is the cryptocurrency
 
@@ -162,8 +163,14 @@ The administrator is signing in when logging in. The administrator is signing in
 ****Brief Description:****
 
 The User Login System Page Diagram (Figure B) User Login System Page of the application. User can access transaction when logged in. Then enters the data. If the user has entered an unsuitable pin, the sign out is output .
+
+****Initial Step by Step Description:****
  
- 
+1. User shall start system with login.
+2. User should access transaction.
+3. The user must entered the an suitable pin.
+4. If the user has entered an unsuitable pin, the sign out.
+
 ## 3.3 Performance Requirement
 The simulation system should run smoothly without any delay.Therefore, the features of the user's computer affect the speed of the system.
 1. GPU: 2.30 Ghz 
