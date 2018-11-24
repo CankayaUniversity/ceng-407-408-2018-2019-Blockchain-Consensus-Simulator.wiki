@@ -64,19 +64,19 @@ This project will benefit from the communication between block chains, it gives 
  
 ****Blockchain:**** Blockchain is a type of distributed ledger, comprised of unchangeable, digitally recorded data in packages called blocks.Each block is then ‘chained’ to the next block, using a cryptographic signature.
 
-****Consensus Algorithm:****A consensus algorithm ensures that the next block in a blockchain is the one and only version of the truth. It keeps powerful adversaries from derailing the system and successfully forking the chain.The most widespread form of consensus algorithm is Bitcoin’s Proof of Work and involves contributing power in the form of computing capacity measured as hash rate. The most common alternative to POW of Proof of Stake.
+****Consensus Algorithm:**** A consensus algorithm ensures that the next block in a blockchain is the one and only version of the truth. It keeps powerful adversaries from derailing the system and successfully forking the chain.The most widespread form of consensus algorithm is Bitcoin’s Proof of Work and involves contributing power in the form of computing capacity measured as hash rate. The most common alternative to POW of Proof of Stake.
 
-****Cryptography:****Cryptography is the encryption and decryption of data.
+****Cryptography:**** Cryptography is the encryption and decryption of data.
 
-****Ethereum:****Ethereum is an open software platform based on blockchain technology that enables developers to write smart contracts and build and deploy decentralized applications.
+****Ethereum:**** Ethereum is an open software platform based on blockchain technology that enables developers to write smart contracts and build and deploy decentralized applications.
 
-****Hash function:****A function that maps data of an arbitrary size.Used to create a “digital ID” or “digital thumbprint” of an input string.
+****Hash function:**** A function that maps data of an arbitrary size.Used to create a “digital ID” or “digital thumbprint” of an input string.
 
 ****P2P(Peer to Peer):****Denoting or relating to computer networks in which each computer can act as a server for the others, allowing shared access to files and peripherals without the need for a central server.
 
 ****Proof of Stake (POS):****A consensus algorithm that chooses the owner of a new block based on the wealth they have or (Stake). There is not a block reward so the forgers take the transaction free.
 
-****Proof of Work (POW):****A consensus algorithm which requires a user to “mine” or solve a complex mathematical puzzle in order to verify a transaction. “Miners” are rewarded with Cryptocurrencies based on computational power.
+****Proof of Work (POW):**** A consensus algorithm which requires a user to “mine” or solve a complex mathematical puzzle in order to verify a transaction. “Miners” are rewarded with Cryptocurrencies based on computational power.
 
 ## 1.4 Overview of Document
 The second part of the document shows the functions of our system and the usage status of each function.Requirement Specification chapter is written for software developers and explained details of the functionality of the blockchain simulation system.
