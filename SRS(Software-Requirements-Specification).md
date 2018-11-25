@@ -142,6 +142,15 @@ There are no external communications interface requirements.
 
 The Main Page Diagram (Figure A) The use case diagram showing the background operations. 
 The administrator is signing in when logging in. The administrator is signing in when logging in. The Pin is controlled by the network. The Pin is controlled by IP Routing and logged in. At the session to be used in pow and pos algorithms and cryptology for security.
+
+****Initial Step by Step Description:****
+
+1. Administrator shall start system with session.
+2. Administrator should access process.
+3. The administrator can control algorithms and cryptography through the process.
+4. The administrator can access network information in the session.
+5. The truth of the IP routing is tested.
+6. Pin validation via IP routing.
  
 ### 3.2.2. User Login System Page
 ****Use Case:****
