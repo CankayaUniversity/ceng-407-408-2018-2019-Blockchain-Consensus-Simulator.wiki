@@ -1,3 +1,3 @@
-[webpage](https://ceng-407-408-Blockchain-Consensus-Simulator/Website.html)
+[webpage](https://sites.google.com/view/blockchain-consensus-simulator/home)
 
 
