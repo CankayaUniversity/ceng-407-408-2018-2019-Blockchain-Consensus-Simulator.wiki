@@ -1,2 +1,2 @@
-[webpage](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/index.html.github.io)
+[webpage](https://github.com/index.html.github.io)
 
