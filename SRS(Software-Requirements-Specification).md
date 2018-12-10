@@ -21,7 +21,6 @@
 ###      2.1.1 Development Methodology
 ### 2.2 User Characteristic
 ###      2.2.1 User
-###      2.2.2.Administrator
 ### 3.Requirements Specification
 ### 3.1 External Interface Requirements
 ###            3.1.1 User interfaces
@@ -29,8 +28,7 @@
 ### 3.1.3 Software interfaces
 ### 3.1.4 Communications interfaces
 ###  3.2 Functional Requirements
-### 3.2.1 Main Page Use Case
-### 3.2.2 Login System Page Use Case
+### 3.2.1 User Page Use Case
 ### 3.3 Performance Requirements
 ### 3.4 Software System Attributes
 ### 3.4.1 Portability
@@ -41,10 +39,7 @@
 ### 3.5 Safety Requirement
 ### 4.References
 ### List of Figures
-****Figure A Main Page Use Case****
-
-****Figure B Login System Page Use Case****
-
+****Figure A User Page Use Case****
 
 # 1. INTRODUCTION 
 
@@ -102,12 +97,6 @@ User must read and understand Turkish language due to simulation system  languag
 ### 2.2.1.2.
 User must know how to use a computer.
 
-### 2.2.2.****Administrator****
-### 2.2.2.1. 
-Administrator must read and understand Turkish language due to simulation system  language is Turkish.
-### 2.2.2.2. 
-Administrator must be know simulation system structure and working principle.
-
 # 3. Requirements Specification
 ## 3.1 External Interface Requirements
 ### 3.1.1. User interfaces
@@ -119,66 +108,31 @@ There are no external software interface requirements.
 ### 3.1.4. Communications interfaces
 There are no external communications interface requirements.
 ## 3.2 Functional Requirements
-### 3.2.1. Administrator Signing Control Page
+### 3.2.1. User Control Page
 ****Use Case:****
-* Administrator
-* Session
-* Process
-* Network
-* Pın verification
-* IP Routing  
 * PoS Algorithm
 * PoW Algorithm
-* Cryptology   
+* Add  new node
+* Change speed
  
  ****Diagram:****
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/administrator%20use%20case%20diagram.PNG" width="600" height="350">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case.PNG" width="600" height="350">
 
 
-****Figure A Main Page Use Case Diagram****
-
-****Brief Description:****
-
-The Main Page Diagram (Figure A) The use case diagram showing the background operations. 
-The administrator is signing in when logging in. The administrator is signing in when logging in. The Pin is controlled by the network. The Pin is controlled by IP Routing and logged in. At the session to be used in pow and pos algorithms and cryptology for security.
-
-****Initial Step by Step Description:****
-
-1. Administrator shall start system with session.
-2. Administrator should access process.
-3. The administrator can control algorithms and cryptography through the process.
-4. The administrator can access network information in the session.
-5. The truth of the IP routing is tested.
-6. Pin validation via IP routing.
- 
-### 3.2.2. User Login System Page
-****Use Case:****
-
-* User
-* Sign in
-* Transaction
-* Data
-* Unsuitable Pin
-* Sign out
-
-****Diagram:****
-
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG" width="600" height="350">
-
-
-***Figure B Main Login System Page Use Case Diagram***
+****Figure A User Page Use Case Diagram****
 
 ****Brief Description:****
 
-The User Login System Page Diagram (Figure B) User Login System Page of the application. User can access transaction when logged in. Then enters the data. If the user has entered an unsuitable pin, the sign out is output .
+The use case Diagram (Figure A) The use case diagram showing the background operations. 
+
+At the session to be used in pow and pos algorithms , add a new node, change speed.
 
 ****Initial Step by Step Description:****
- 
-1. User shall start system with login.
-2. User should access transaction.
-3. The user must entered the an suitable pin.
-4. If the user has entered an unsuitable pin, the sign out.
+
+1. The user should be able to choose PoW and PoS algorithm.
+2. The user should add a new node.
+3. The user should be able to change speed.
 
 ## 3.3 Performance Requirement
 The simulation system should run smoothly without any delay.Therefore, the features of the user's computer affect the speed of the system.
