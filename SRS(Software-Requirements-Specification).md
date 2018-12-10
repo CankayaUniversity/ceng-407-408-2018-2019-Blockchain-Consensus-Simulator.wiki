@@ -117,7 +117,7 @@ There are no external communications interface requirements.
  
  ****Diagram:****
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case.PNG" width="600" height="350">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG" width="600" height="350">
 
 
 ****Figure A User Page Use Case Diagram****
