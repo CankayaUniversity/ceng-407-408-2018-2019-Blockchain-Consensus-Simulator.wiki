@@ -47,6 +47,7 @@
 **3.1.1 GUI Design** 
 
 **3.1.2 Pow Algorithm**
+
 **3.1.3 Pos Algorithm**
 
 **3.1.4 Add Node and Change Speed**
@@ -173,7 +174,7 @@ Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 **Figure 3 Project Components of Blockchain**
 
-## 3.1 Brief Description of Figure 3
+## 3.1 Brief Description of Figure 
 
 Components of the Blockchain Project are shown in the Figure 3 All designed systems of the simulation are displayed in the block diagram in the figure. There are five main components of the system which have their own sub-systems.   
 
