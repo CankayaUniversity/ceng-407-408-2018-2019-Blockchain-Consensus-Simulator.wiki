@@ -80,7 +80,8 @@ With this project, we will simulate the blockchain consensus, the POW and POS al
 ## 1.3 GLOSSARY
 ****Term/Definition:****
 
-**BLOCK DIAGRAM :** The type of schema which the components in the system are displayed in blocks
+**BLOCK DIAGRAM :** The type of schema which the components in the system are displayed in blocks.
+
 **SDD :** Software Design Document.
 
 **UML DIAGRAM :** It is a modelling language which is used in Software Engineering.
@@ -105,9 +106,6 @@ For developing the project, we have planned to use Scrum which is an agile softw
 Considering all these steps, Scrum was chosen as the most suitable methodology for the project.
 
 ### 2.1.1. Class Diagram
-
-*Figure 1 Class Diagram of Blockchain Consensus Algorithm project 
-
 ### 2.1.2. Work Plan 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram.png" width="400" height="200">
 
