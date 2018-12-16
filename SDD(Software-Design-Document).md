@@ -110,9 +110,11 @@ For developing the project, we have planned to use Scrum which is an agile softw
 Considering all these steps, Scrum was chosen as the most suitable methodology for the project.
 
 ### 2.1.1. Class Diagram
-*Figure 1 Class Diagram of Blockchain Consensus Algorithm project 
-2.1.2. Work Plan 
 
+*Figure 1 Class Diagram of Blockchain Consensus Algorithm project 
+
+### 2.1.2. Work Plan 
+![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram.png)
 
 **Figure 1. Work Plan**
 
@@ -166,8 +168,9 @@ Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 **Priority:** Medium
 
-2.3 Activity Diagram
+## 2.3 Activity Diagram
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram_2.png)
 
 **Figure 2  Activity Diagram of Scenario Generator**
  
@@ -175,6 +178,7 @@ Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 ### 3. USE CASE REALIZATIONS 
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/figure3_.PNG)
 
 **Figure 3 Project Components of Blockchain**
 
