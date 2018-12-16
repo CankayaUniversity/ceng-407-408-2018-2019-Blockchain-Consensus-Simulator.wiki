@@ -170,7 +170,7 @@ Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each
  
  Figure 2 shows how the scenario generation works as an activity diagram.
 
-### 3. USE CASE REALIZATIONS 
+# 3. USE CASE REALIZATIONS 
 <img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/figure3_.PNG" width="500" height="400">
 
 **Figure 3 Project Components of Blockchain**
