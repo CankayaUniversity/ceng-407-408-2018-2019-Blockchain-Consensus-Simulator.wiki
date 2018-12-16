@@ -10,37 +10,56 @@
 
 ***
 
-1. INTRODUCTION
-            1.1 Purpose
-             1.2 Scope 
-1.3 Glossary .
-1.4 Overview of Document  
-1.5 Motivation 
+**1. INTRODUCTION** 
 
-2. ARCHITECTURE DESIGN
-2.1 Simulation Design Approach 
-2.1.1 Class Diagram 
-2.1.2 Work Plan
-2.2 Architecture Design of Simulation
- 2.2.1 Options Management
-2.2.2 Node Menu
-2.3 Activity Diagram
+**1.1 Purpose**
 
- 3. USE CASE REALIZATIONS
-3.1 Brief Description of Figure
-3.1.1 GUI Design 
-3.1.2 Pow Algorithm
-3.1.3 Pos Algorithm
-3.1.4 Add Node and Change Speed
-3.1.5 Characteristic Mechanic Design 
+**1.2 Scope**
 
- 4. REFERENCES
+**1.3 Glossary**
 
-AppendiX
+**1.4 Overview of Document** 
+ 
+**1.5 Motivation**
 
-Figure 1 Work plan
-Figure 2 Activity Diagram of Scenario Generator
-Figure 3 Project Components of Blockchain
+**2. ARCHITECTURE DESIGN**
+
+**2.1 Simulation Design Approach**
+
+**2.1.1 Class Diagram** 
+
+**2.1.2 Work Plan**
+
+**2.2 Architecture Design of Simulation**
+
+**2.2.1 Options Management**
+
+**2.2.2 Node Menu**
+
+**2.3 Activity Diagram**
+
+**3. USE CASE REALIZATIONS**
+
+**3.1 Brief Description of Figure**
+
+**3.1.1 GUI Design** 
+
+**3.1.2 Pow Algorithm**
+**3.1.3 Pos Algorithm**
+
+**3.1.4 Add Node and Change Speed**
+
+**3.1.5 Characteristic Mechanic Design** 
+
+**4. REFERENCES**
+
+**Appendix**
+
+**Figure 1 Work plan**
+
+**Figure 2 Activity Diagram of Scenario Generator**
+
+**Figure 3 Project Components of Blockchain**
 
 
 
@@ -49,132 +68,140 @@ Figure 3 Project Components of Blockchain
 
 
 
-1. INTRODUCTION
+# 1. INTRODUCTION
 
-1.1   PURPOSE
+## 1.1   PURPOSE
+
 The purpose of this document is to test the behavior of a blockchain consensus simulator consensus algorithm, to examine pow pos algorithms closely,  processing speeds and observe the main blockchain and fork, we have developed a decentralized blockchain network, which makes it possible to generate and simulate the transmission of transaction orders. This system can also be used to monitor the effects of blockchain based system applications.
+
 In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
 
-1.2 SCOPE
+## 1.2 SCOPE
+
 Nowadays, the software used for blockchain based systems is insufficient in many ways.For this reason, having an easy user interface has created the need for an application to modify the basic parameters to create a network and to observe the behavior of the consensus algorithm.
 
 With this project, we will simulate the blockchain consensus, the POW and POS algorithms used, and how the mining process takes place. We will use the Java language and GUI(Graphical User Interface) to simulate our simulation. The GUI is an interface for visual communication between the program and the user. The Java programming language uses AWT and Swing libraries for GUI. The swing library has all the tools you need to write portable applications that are easy to use. We plan to use the swing libraries for our project.
 
-1.3 GLOSSARY
-Term/Definition:
-BLOCK DIAGRAM : The type of schema which the components in the system are displayed in blocks
-SDD : Software Design Document.
-UML DIAGRAM : It is a modelling language which is used in Software Engineering.
-POW : A proof of work is a piece of data which is difficult (costly, time-consuming) to produce but easy for others to verify and which satisfies certain requirements. Producing a proof of work can be a random process with low probability so that a lot of trial and error is required on average before a valid proof of work is generated.
-POS : Proof of Stake is one of the commonly used consensus protocols within blockchain technology.
+## 1.3 GLOSSARY
+****Term/Definition:****
 
-1.4 OVERVIEW OF DOCUMENT 
+**BLOCK DIAGRAM :** The type of schema which the components in the system are displayed in blocks
+**SDD :** Software Design Document.
+
+**UML DIAGRAM :** It is a modelling language which is used in Software Engineering.
+
+**POW :** A proof of work is a piece of data which is difficult (costly, time-consuming) to produce but easy for others to verify and which satisfies certain requirements. Producing a proof of work can be a random process with low probability so that a lot of trial and error is required on average before a valid proof of work is generated.
+
+**POS :** Proof of Stake is one of the commonly used consensus protocols within blockchain technology.
+
+## 1.4 OVERVIEW OF DOCUMENT 
+
 This document describes the software design we will use for blockchain consensus simulation. In the architectural design section, we showed the whole structure of the system and how it was installed.
 
-1.5 MOTIVATION
+## 1.5 MOTIVATION
+
 We aim to simulate Bitcoin consensus as a group.While doing this project, we will use the Java language and GUI interface.We aim to design an easy-to-understand simulation using what we learned from Java programming.Thanks to this project we have developed, we will simulate how the consensus is formed, how the digging process is realized, and the work of the POW and POS algorithms
 
 
-2. ARCHITECTURE DESIGN
+# 2. ARCHITECTURE DESIGN
 
-2.1 Simulation Design Approach 
+## 2.1 Simulation Design Approach 
 For developing the project, we have planned to use Scrum which is an agile software development methodology. The Scrum method offers us a simple but flexible management phase, rather than specifying the steps that need to be followed in detail in the project when developing a project.[1]Particularly, it is possible to change this process while splinters are moving. Scrum is also divided into sprints to complete the time required for the main work to be done.There are tasks for team members in the split.At the end of each splint, the necessary tests are carried out. This allows us to reduce the errors that may occur during the development of the software.For these reasons we decided to develop our project with Scrum which is an agile software development methodology.. We have created a Scrum Board to complete the tasks defined in the project.So that we have made the distribution of tasks and the need to complete the time we have divided the splints.After each period is completed, necessary tests are performed.
 Considering all these steps, Scrum was chosen as the most suitable methodology for the project.
 
-2.1.1. Class Diagram
+### 2.1.1. Class Diagram
 *Figure 1 Class Diagram of Blockchain Consensus Algorithm project 
 2.1.2. Work Plan 
 
 
-Figure 1. Work Plan
+**Figure 1. Work Plan**
 
 Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each stage has completed the tasks of team members as well as individually.
 
 
-2.2. Architecture Design of Simulation 
+## 2.2. Architecture Design of Simulation 
+### 2.2.1 Options Menu
 
-2.2.1 Options Menu
-Summary: This system is used by user.User can add node , select pow or pos algorithm and show or change speed from simulated system.
-Actor: User
-Precondition: User must run the program.
-Basic Sequence:
-User can be add node from the system by selected add button .
-User can see the results with the selected pow and pos buttons in the system.
-User can be show and change speed from the system by selecting change button.
-User can be add node from the system by selected add button .
-User can see the results with the selected pow and pos buttons in the system.
-User can be show and change speed from the system by selecting change or save button.
-Exception: None.
-Post Conditions: None
-Priority: High
-2.2.2 Node Menu
-Summary: This system is used by user.User can add node when filled node information.
-Actor: User
-Precondition: User must add node successfully.
-Basic Sequence:
+**Summary:** This system is used by user.User can add node , select pow or pos algorithm and show or change speed from simulated system.
+
+**Actor:** User
+
+**Precondition:** User must run the program.
+
+**Basic Sequence:**
+
+1.User can be add node from the system by selected add button .
+
+2.User can see the results with the selected pow and pos buttons in the system.
+
+3.User can be show and change speed from the system by selecting change button.
+
+4.User can be add node from the system by selected add button .
+
+5.User can see the results with the selected pow and pos buttons in the system.
+
+6.User can be show and change speed from the system by selecting change or save button.
+
+**Exception:** None.
+
+**Post Conditions:** None
+
+**Priority:** High
+
+### 2.2.2 Node Menu
+
+**Summary:** This system is used by user.User can add node when filled node information.
+
+**Actor**: User
+
+**Precondition:** User must add node successfully.
+
+**Basic Sequence:**
+
 1.user can be add new node with filled the selected  fields in the system.
-Exception: None.
-Post Conditions: None
-Priority: Medium
+
+**Exception:** None
+
+**Post Conditions:** None
+
+**Priority:** Medium
 
 2.3 Activity Diagram
 
 
-Figure 2  Activity Diagram of Scenario Generator
+**Figure 2  Activity Diagram of Scenario Generator**
  
-
  Figure 2 shows how the scenario generation works as an activity diagram.
 
+### 3. USE CASE REALIZATIONS 
 
 
+**Figure 3 Project Components of Blockchain**
 
+## 3.1 Brief Description of Figure 3
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3. USE CASE REALIZATIONS 
-
-
-Figure 3 Project Components of Blockchain
-
-
-
-
-
-
-3.1 Brief Description of Figure 3
 Components of the Blockchain Project are shown in the Figure 3 All designed systems of the simulation are displayed in the block diagram in the figure. There are five main components of the system which have their own sub-systems.   
 
-3.1.1 GUI Design
+### 3.1.1 GUI Design
+
 GUI design is responsible for interaction between the users and the system. Users select the type of algorithm they want and proceeds to the process by using the algorithm. Users can add nodes and operate on nodes. Users can make changes to the system's speed.
 
-3.1.2 PoW Algorithm
-the user select pow algorithm .
+### 3.1.2 PoW Algorithm
 
+The user select pow algorithm .
 
-3.1.3 PoS Algorithm
-the user selects pos algorithm to use.
+### 3.1.3 PoS Algorithm
 
-3.1.4 Add
-user adds nodes and they are randomly generate.
+The user selects pos algorithm to use.
 
-3.1.5 Change speed
+### 3.1.4 Add
+
+User adds nodes and they are randomly generate.
+
+### 3.1.5 Change speed
+
 User can see the speed and change the speed
-
-
-4. REFERENCES
+# 4. REFERENCES
 
 [1]ACMSoftware.(2018).ScrumNedir?.[online]Availableat:http://www.acm-software.com/scrum/ [Accessed 23 Nov. 2018].
 
