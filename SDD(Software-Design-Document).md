@@ -61,13 +61,6 @@
 
 **Figure 3 Project Components of Blockchain**
 
-
-
-
-
-
-
-
 # 1. INTRODUCTION
 
 ## 1.1   PURPOSE
@@ -114,7 +107,7 @@ Considering all these steps, Scrum was chosen as the most suitable methodology f
 *Figure 1 Class Diagram of Blockchain Consensus Algorithm project 
 
 ### 2.1.2. Work Plan 
-![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram.png)
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram.png" width="400" height="400">
 
 **Figure 1. Work Plan**
 
@@ -169,16 +162,14 @@ Figure 1 shows the work plan. Tasks to be performed are divided into weeks. Each
 **Priority:** Medium
 
 ## 2.3 Activity Diagram
-
-![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram_2.png)
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram_2.png" width="400" height="400">
 
 **Figure 2  Activity Diagram of Scenario Generator**
  
  Figure 2 shows how the scenario generation works as an activity diagram.
 
 ### 3. USE CASE REALIZATIONS 
-
-![](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/figure3_.PNG)
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/figure3_.PNG" width="400" height="400">
 
 **Figure 3 Project Components of Blockchain**
 
