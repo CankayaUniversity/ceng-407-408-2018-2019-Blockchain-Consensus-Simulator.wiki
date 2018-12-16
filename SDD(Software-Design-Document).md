@@ -1,5 +1,5 @@
 ***
-# ****SDD(Software Design Document)****
+# ****Software Design Document****
 * ****Canay TAŞAR (c1511057@student.cankaya.edu.tr)****
 
 * ****Hanife Hazel GÜLLER (c1611669@student.cankaya.edu.tr)****
