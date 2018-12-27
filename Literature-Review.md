@@ -82,7 +82,7 @@ So what can we simulate? Their simulations are often used to experiment in real 
 
 The application and design of the simulators is as complex as the simulated program. It has been a concerted effort to implement the latest developments in order to eliminate the increasing complexity. These efforts have led to simulators that are easy to maintain and develop. 
 
-The most important paradigm that is currently used to implement simulators is the generation-oriented paradigms. While we are building Blockchain Consensus Simulator, we are one of the object oriented paradigms.
+The most important paradigm that is currently used to implement simulators is the generation-oriented paradigms. While we are building Blockchain Consensus Simulator, we are one of the object oriented paradigms.[4]
 
 ### ****1.ADVANTAGES OF SIMULATION****
 Simulators have many advantages.If we take a look at these advantages, the systems we simulate most provide practical feedback to users. These simulated systems enable us to obtain information about the product and to determine the accuracy and efficiency. One of the main advantages of simulators is that they can provide practical feedback to users when designing real-world systems. Simulators are frequently used in teaching or demonstrating concepts. And this is seen as another effective benefit of simulators. Simulated systems dynamically display their behavior and relationships. Thus, the system is explained to the user in a meaningful way.
@@ -91,7 +91,7 @@ If we briefly summarize the main advantages of the simulation; Provides a virtua
 
 ### ****2.DISADVANTAGES OF SIMULATION****
 
-When designing a simulation, measuring how a system affects other system can be expensive to build the model. To be able to simulate a system, all factors on the system must know. Without this information, we cannot create a simulation. Another disadvantage is that the results of some simulations can be complex and difficult to interpret.
+When designing a simulation, measuring how a system affects other system can be expensive to build the model. To be able to simulate a system, all factors on the system must know. Without this information, we cannot create a simulation. Another disadvantage is that the results of some simulations can be complex and difficult to interpret. [5]
 
 
 ***
@@ -107,5 +107,8 @@ In this CENG 407 project, we talk about the blockchain consensus simulator. Base
 
 [3] N. Acheson, “What is bitcoin?,” CoinDesk, 29-Jan-2018. [Online]. Available: https://www.coindesk.com/information/what-is-bitcoin/. [Accessed: 30-Oct-2018].
 
+[4] Introduction. [Online]. Available: http://web.cs.mun.ca/~donald/msc/node4.html. [Accessed: 07-Nov-2018].
+
+[5] GCSE Bitesize: Advantages and disadvantages of simulation,” BBC. [Online]. Available: http://www.bbc.co.uk/schools/gcsebitesize/ict/modelling/1computersimulationrev3.shtml. [Accessed: 07-Nov-2018].
 
 *****
