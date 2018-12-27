@@ -72,7 +72,8 @@ In the case of pow algorithms, it is necessary to solve the problems of miners t
 ### POS(Proof of Stake):
 Proof of Stake is the crypto money infrastructure algorithm. Pos is fast and efficient.
 PoS coins are produced at the beginning of the system and are sent to the wallets at certain intervals according to the investment made. In our pos electronic wallet we only need to keep the money. Pos is a way of accessing the distributed consensus. It makes less computations in pos studies, so it is less laborious and low cost. With pos, miners can control some of their money by placing them on the process block. If the cost of the coin you buy from the Proof Of Stake system goes down too much, your earnings rate will be reduced.
-##**** 4. SIMULATION SYSTEMS****
+
+## ****4. SIMULATION SYSTEMS****
 A simulation is to model and simulate the operation of a real process or system within a certain period of time. It is an animation that allows us to fully see the process in real life without risking our current performance. Simulation enables the generation of the artificial history of a system. It leads to the making of inferences by utilizing the produced system.Today, the behavior of a developing and developing system is developed by developing a simulation model.This model makes a number of assumptions about the operation of the system.
 
 Simulation is a unique approach to making confident, evidence-based decisions that will increase the efficiency and profitability of a product. So how does the simulation work ? Simulation is an effective technique to simulate an existing or proposed system (process). The simulating software allows us to create a visual representation of our process, similar to the flowchart. The activities and resources we add tell the simulation to imitate real life behavior. 
