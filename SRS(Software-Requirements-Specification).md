@@ -136,7 +136,7 @@ There are no external communications interface requirements.
 
 ****Figure A Use Case Diagram****
 
-***Brief Description:****
+***Brief Description:***
 
 The use case Diagram (Figure A) The use case diagram showing the background operations. 
 At the session to be used delete network,select node , add a new node, create random network add edge and choose POW or POS algorithm.
