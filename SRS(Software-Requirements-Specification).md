@@ -255,8 +255,11 @@ At the session to be used Next Step, Previous Step, Play All, Stop.
 ****Initial Step by Step Description:****
 
 ****1.**** The user can forward simulation to 1 ms.
+
 ****2.**** The user simulation can be reduced to 1 ms.
+
 ****3.**** The user can play the simulation.
+
 ****4.**** The user can stop the simulation.
 
 ## 3.3 Performance Requirement
