@@ -173,7 +173,7 @@ At the session to be used Enter Node Number, Enter Edge Number, Enter the Percen
 2. The user must enter the number of edge on the network.
 3. The user must enter the connection percentage. The system communicates between the edge and nodes according to the percentage entered.
 
-****Use Case: ****
+****Use Case:****
 
 * Delete Node
 * Delete Edge
