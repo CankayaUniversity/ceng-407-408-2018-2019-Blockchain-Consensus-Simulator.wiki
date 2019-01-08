@@ -110,7 +110,7 @@ Considering all these steps, Scrum was chosen as the most suitable methodology f
 
 ### 2.1.1. Class Diagram
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/class.PNG" width="400" height="400">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/class.PNG" width="500" height="400">
 
 ****Figure 1. Class Diagram****
 
