@@ -200,7 +200,7 @@ At the session to be used delete node, delete edge, change hash rate/ stake, add
 3. The user can add transaction. To do this, you must enter transaction fee.
 4. The user can delete the edge to which the node is attached.
 
-****Use Case: ****
+****Use Case:****
 
 * Enter Hash Rate/ Stake
 * Enter Transaction Fee Range
@@ -222,7 +222,7 @@ Initial Step by Step Description:
 2. The user must enter the fee rang of the transactions.
 3. The user can enter or change the production speed of transactions.
 
-****Use Case: ****
+****Use Case:****
 
 * Next Step
 * Previous Step
@@ -247,6 +247,7 @@ The user can stop the simulation.
 
 ## 3.3 Performance Requirement
 The simulation system should run smoothly without any delay.Therefore, the features of the user's computer affect the speed of the system.
+
 1. GPU: 2.30 Ghz 
 
 2. CPU: Intel i5-6200U / Intel Core or better
