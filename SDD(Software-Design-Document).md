@@ -34,9 +34,11 @@
 
 **2.2 Architecture Design of Simulation**
 
-**2.2.1 Options Management**
+**2.2.1 Network Menu**
 
 **2.2.2 Node Menu**
+
+**2.2.3 Simulation Menu**
 
 **2.3 Activity Diagram**
 
@@ -123,9 +125,9 @@ Figure 2 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 
 ## 2.2. Architecture Design of Simulation 
-### 2.2.1 Options Menu
+### 2.2.1  Network Menu
 
-**Summary:** This system is used by user.User can add node , select pow or pos algorithm and show or change speed from simulated system.
+**Summary:**  This system is used by user. The user can create random network , select pow or pos algorithm, add a new node, select node and delete network.
 
 **Actor:** User
 
@@ -133,17 +135,15 @@ Figure 2 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 **Basic Sequence:**
 
-1.User can be add node from the system by selected add button .
+1.The user can create a random network. To do this, it has to select one of the POW or POS algorithms.
 
-2.User can see the results with the selected pow and pos buttons in the system.
+2.The user can add node or edge to create a network.
 
-3.User can be show and change speed from the system by selecting change button.
+3.The user can choose to make changes to the node.
 
-4.User can be add node from the system by selected add button .
+4. The user has to choose which of the POW or POS algorithms to use on the network.
 
-5.User can see the results with the selected pow and pos buttons in the system.
-
-6.User can be show and change speed from the system by selecting change or save button.
+5.The user can delete the entire network.
 
 **Exception:** None.
 
@@ -153,21 +153,58 @@ Figure 2 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 ### 2.2.2 Node Menu
 
-**Summary:** This system is used by user.User can add node when filled node information.
+**Summary:** This system is used by user.  The user can delete node, add transaction, change transaction fee, set transaction speed, change hash rate and change stake.
 
 **Actor**: User
 
-**Precondition:** User must add node successfully.
+**Precondition:** User must create edge successfully.
 
 **Basic Sequence:**
 
-1.User can be add new node with filled the selected  fields in the system.
+1. The user can delete the node.
+
+2. The user can change the node's hashrate.
+
+3. The user can add transaction. To do this, you must enter transaction fee.
+
+4. The user can delete the edge to which the node is attached.
+
+5. The user must enter hashrate for the POW algorithm or stake for the POS algorithm.
+
+6. The user must enter the fee range of the transactions.
+
+7. The user can enter or change the production speed of transactions.
 
 **Exception:** None
 
 **Post Conditions:** None
 
 **Priority:** Medium
+
+**Basic Sequence:**
+
+1. The user can forward simulation to 1 ms.
+
+2. The user simulation can be reduced to 1 ms.
+
+3. The user can play the simulation.
+
+4. The user can stop the simulation.
+
+**Exception:** None
+
+**Post Conditions:** None
+
+**Priority:** Medium
+
+
+### 2.2.2 Simulation Menu
+
+**Summary:** This system is used by user.  The user can see next step, previous step, play all and stop simulation.
+
+**Actor:** User
+
+**Precondition:** User must create system successfully.
 
 ## 2.3 Activity Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Activity_diagram.PNG" width="600" height="400">
