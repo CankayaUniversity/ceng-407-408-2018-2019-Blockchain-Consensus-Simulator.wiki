@@ -170,14 +170,14 @@ Figure 2 shows the work plan. Tasks to be performed are divided into weeks. Each
 **Priority:** Medium
 
 ## 2.3 Activity Diagram
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Untitled%20Diagram_2.png" width="400" height="400">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Activity_diagram.PNG" width="600" height="400">
 
 **Figure 3. Activity Diagram of Scenario Generator**
  
  Figure 3 shows how the scenario generation works as an activity diagram.
 
 # 3. USE CASE REALIZATIONS 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/figure3_.PNG" width="500" height="400">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/flowchart.jpeg" width="500" height="300">
 
 **Figure 4. Project Components of Blockchain**
 
