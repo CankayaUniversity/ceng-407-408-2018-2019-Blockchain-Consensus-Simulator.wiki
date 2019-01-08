@@ -135,15 +135,15 @@ Figure 2 shows the work plan. Tasks to be performed are divided into weeks. Each
 
 **Basic Sequence:**
 
-1.The user can create a random network. To do this, it has to select one of the POW or POS algorithms.
+1. The user can create a random network. To do this, it has to select one of the POW or POS algorithms.
 
-2.The user can add node or edge to create a network.
+2. The user can add node or edge to create a network.
 
-3.The user can choose to make changes to the node.
+3. The user can choose to make changes to the node.
 
 4. The user has to choose which of the POW or POS algorithms to use on the network.
 
-5.The user can delete the entire network.
+5. The user can delete the entire network.
 
 **Exception:** None.
 
