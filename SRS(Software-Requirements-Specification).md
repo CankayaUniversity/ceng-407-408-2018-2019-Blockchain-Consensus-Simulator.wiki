@@ -143,11 +143,15 @@ At the session to be used delete network,select node , add a new node, create ra
 
 ****Initial Step by Step Description:****
 
-1. The user can create a random network.
-2. The user can add node or edge to create a network.
-3. The user can choose to make changes to the node.
-4. The user has to choose which of the POW or POS algorithms to use on the network.
-5. The user can delete the entire network.
+****1.**** The user can create a random network.
+
+****2.**** The user can add node or edge to create a network.
+
+****3.**** The user can choose to make changes to the node.
+
+****4.**** The user has to choose which of the POW or POS algorithms to use on the network.
+
+****5.**** The user can delete the entire network.
  
 
 ****Use Case:****
@@ -169,9 +173,11 @@ At the session to be used Enter Node Number, Enter Edge Number, Enter the Percen
 
 ****Initial Step by Step Description:****
 
-1. The user must enter the number of nodes on the network.
-2. The user must enter the number of edge on the network.
-3. The user must enter the connection percentage. The system communicates between the edge and nodes according to the percentage entered.
+****1.**** The user must enter the number of nodes on the network.
+
+****2.**** The user must enter the number of edge on the network.
+
+****3.**** The user must enter the connection percentage. The system communicates between the edge and nodes according to the percentage entered.
 
 ****Use Case:****
 
@@ -195,10 +201,13 @@ At the session to be used delete node, delete edge, change hash rate/ stake, add
  
 ****Initial Step by Step Description:****
 
-1. The user can delete the node.
-2. The user can change the node's hashrate.
-3. The user can add transaction. To do this, you must enter transaction fee.
-4. The user can delete the edge to which the node is attached.
+****1.**** The user can delete the node.
+
+****2.**** The user can change the node's hashrate.
+
+****3.**** The user can add transaction. To do this, you must enter transaction fee.
+
+****4.**** The user can delete the edge to which the node is attached.
 
 ****Use Case:****
 
@@ -216,11 +225,14 @@ At the session to be used delete node, delete edge, change hash rate/ stake, add
 
 The use case Diagram (Figure D) The use case diagram showing the background operations.
 At the session to be used enter hash rate/ stake, enter transaction fee range, set transaction generation speed
-Initial Step by Step Description:
 
-1.  The user must enter hashrate for the POW algorithm or stake for the POS algorithm.
-2. The user must enter the fee rang of the transactions.
-3. The user can enter or change the production speed of transactions.
+****Initial Step by Step Description:****
+
+****1.****  The user must enter hashrate for the POW algorithm or stake for the POS algorithm.
+
+****2.**** The user must enter the fee rang of the transactions.
+
+****3.**** The user can enter or change the production speed of transactions.
 
 ****Use Case:****
 
@@ -238,23 +250,25 @@ Initial Step by Step Description:
 ****Brief Description:****
 
 The use case Diagram (Figure E) The use case diagram showing the background operations.
-At the session to be used Next Step, Previous Step, Play All, Stop
-Initial Step by Step Description:
-User can forward simulation to 1 ms.
-User simulation can be reduced to 1 ms.
-The user can play the simulation.
-The user can stop the simulation.
+At the session to be used Next Step, Previous Step, Play All, Stop.
+
+****Initial Step by Step Description:****
+
+****1.**** The user can forward simulation to 1 ms.
+****2.**** The user simulation can be reduced to 1 ms.
+****3.**** The user can play the simulation.
+****4.**** The user can stop the simulation.
 
 ## 3.3 Performance Requirement
 The simulation system should run smoothly without any delay.Therefore, the features of the user's computer affect the speed of the system.
 
-1. GPU: 2.30 Ghz 
+****1.**** GPU: 2.30 Ghz 
 
-2. CPU: Intel i5-6200U / Intel Core or better
+****2.**** CPU: Intel i5-6200U / Intel Core or better
 
-3. RAM: 4 GB or more
+****3.**** RAM: 4 GB or more
 
-6. Operating system: Windows 7 , Windows 8.1 or later, Windows 10
+****4.**** Operating system: Windows 7 , Windows 8.1 or later, Windows 10
 
 ## 3.4 Software System Attributes
 ### 3.4.1 Portability
