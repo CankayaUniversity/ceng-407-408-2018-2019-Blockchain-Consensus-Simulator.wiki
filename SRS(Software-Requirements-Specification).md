@@ -41,6 +41,12 @@
 ### List of Figures
 ****Figure A User Page Use Case****
 
+****Figure B User Page Use Case****
+
+****Figure C User Page Use Case****
+
+****Figure D User Page Use Case****
+
 # 1. INTRODUCTION 
 
 ## 1.1 Purpose 
@@ -91,10 +97,13 @@ The Scrum method offers us a simple but flexible management phase, rather than s
 Scrum is also divided into sprints to complete the time required for the main work to be done.There are tasks for team members in the split.At the end of each splint, the necessary tests are carried out. This allows us to reduce the errors that may occur during the development of the software.For these reasons we decided to develop our project with Scrum which is an agile software development methodology.
 We have created a Scrum Board to complete the tasks defined in the project.So that we have made the distribution of tasks and the need to complete the time we have divided the splints.After each period is completed, necessary tests are performed.
 ## 2.2 User Characteristic
-### 2.2.1.****User****
-### 2.2.1.1.
+### 2.2.1.User
+****2.2.1.1.****
+
 User must read and understand Turkish language due to simulation system  language is Turkish.
-### 2.2.1.2.
+
+****2.2.1.2.****
+
 User must know how to use a computer.
 
 # 3. Requirements Specification
@@ -108,30 +117,133 @@ There are no external software interface requirements.
 ### 3.1.4. Communications interfaces
 There are no external communications interface requirements.
 ## 3.2 Functional Requirements
+
 ### 3.2.1. User Control Page
+
 ****Use Case:****
-* PoS Algorithm
-* PoW Algorithm
-* Add  new node
-* Change speed
+
+* Delete Network
+* Select Node
+* Add  Node
+* Create Random Network 
+* Add edge and
+* choose POW or POS algorithm
  
- ****Diagram:****
+ 
+****Diagram:****
 
-<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/user%20use%20case%20diagram.PNG" width="400" height="300">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case_diagram1.PNG" width="400" height="400">
 
-****Figure A User Page Use Case Diagram****
+****Figure A Use Case Diagram****
 
-****Brief Description:****
+***Brief Description:****
 
 The use case Diagram (Figure A) The use case diagram showing the background operations. 
-
-At the session to be used in pow and pos algorithms , add a new node, change speed.
+At the session to be used delete network,select node , add a new node, create random network add edge and choose POW or POS algorithm.
 
 ****Initial Step by Step Description:****
 
-1. The user should be able to choose PoW and PoS algorithm.
-2. The user should add a new node.
-3. The user should be able to change speed.
+1. The user can create a random network.
+2. The user can add node or edge to create a network.
+3. The user can choose to make changes to the node.
+4. The user has to choose which of the POW or POS algorithms to use on the network.
+5. The user can delete the entire network.
+ 
+
+Use Case: 
+
+* Enter Node Number
+* Enter Edge Number
+* Enter the Percentage of Connection
+
+****Diagram:**** 
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case_diagram2.PNG" width="400" height="400">
+
+****Figure B Use Case Diagram****
+
+****Brief Description:****
+
+The use case Diagram (Figure B) The use case diagram showing the background operations.
+At the session to be used Enter Node Number, Enter Edge Number, Enter the Percentage of Connection
+
+****Initial Step by Step Description:****
+
+1. The user must enter the number of nodes on the network.
+2. The user must enter the number of edge on the network.
+3. The user must enter the connection percentage. The system communicates between the edge and nodes according to the percentage entered.
+
+****Use Case: ****
+
+* Delete Node
+* Delete Edge
+* Change Hash Rate/ Stake
+* Add Transaction
+
+****Diagram:****
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case_diagram3.PNG" width="400" height="400">
+
+****Figure C Use Case Diagram****
+ 
+ 
+****Brief Description:****
+
+The use case Diagram (Figure C) The use case diagram showing the background operations.
+At the session to be used delete node, delete edge, change hash rate/ stake, add transaction.
+ 
+ 
+****Initial Step by Step Description:****
+
+1. The user can delete the node.
+2. The user can change the node's hashrate.
+3. The user can add transaction. To do this, you must enter transaction fee.
+4. The user can delete the edge to which the node is attached.
+
+****Use Case: ****
+
+* Enter Hash Rate/ Stake
+* Enter Transaction Fee Range
+* Set Transaction Generation Speed
+
+****Diagram:****
+ 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case_diagram4.PNG" width="400" height="400">
+
+****Figure D Use Case Diagram****
+ 
+****Brief Description:****
+
+The use case Diagram (Figure D) The use case diagram showing the background operations.
+At the session to be used enter hash rate/ stake, enter transaction fee range, set transaction generation speed
+Initial Step by Step Description:
+
+1.  The user must enter hashrate for the POW algorithm or stake for the POS algorithm.
+2. The user must enter the fee rang of the transactions.
+3. The user can enter or change the production speed of transactions.
+
+****Use Case: ****
+
+* Next Step
+* Previous Step
+* Play All
+* Stop
+
+****Diagram:****
+
+<img src="https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/use_case_diagram5.PNG" width="400" height="400">
+
+****Figure E Use Case Diagram****
+
+****Brief Description:****
+
+The use case Diagram (Figure E) The use case diagram showing the background operations.
+At the session to be used Next Step, Previous Step, Play All, Stop
+Initial Step by Step Description:
+User can forward simulation to 1 ms.
+User simulation can be reduced to 1 ms.
+The user can play the simulation.
+The user can stop the simulation.
 
 ## 3.3 Performance Requirement
 The simulation system should run smoothly without any delay.Therefore, the features of the user's computer affect the speed of the system.
