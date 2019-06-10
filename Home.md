@@ -6,7 +6,7 @@
 * M.Mustafa ERCAN
 * Yağmur Ebrar ÖZYURT 
 ## This wiki page includes:
-* [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/WorkPlan.png) 
+* [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/WorkPlan.png width="500" height="400") 
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/wiki/SRS(Software-Requirements-Specification))
 * [Website](https://sites.google.com/view/blockchain-consensus-simulator/home)
