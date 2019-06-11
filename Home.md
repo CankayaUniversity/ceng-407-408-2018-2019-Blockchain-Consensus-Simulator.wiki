@@ -13,3 +13,4 @@
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/wiki/SDD(Software-Design-Document))
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/CENG_407_Project_Report.pdf)
 * [Presentation](https://docs.google.com/presentation/d/1KmpUGoggAEMjWFVqqQl5XsO3wfeYjMEPfA1B7JxNSag/edit?usp=sharing)
+* [CENG408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/CENG408-Project-%20Poster.pdf)
