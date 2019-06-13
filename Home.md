@@ -16,3 +16,4 @@
 * [CENG408 Project Poster](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/CENG408-Project-%20Poster.pdf)
 * [CENG408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/CENG408%20Project%20Report.pdf)
 * [Project Video](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Project%20Video.zip)
+* [CENG408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-Blockchain-Consensus-Simulator/blob/master/Ceng%20408%20PPT.pptx)
